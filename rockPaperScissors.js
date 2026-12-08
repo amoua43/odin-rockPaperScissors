@@ -9,13 +9,13 @@ getComputerChoice will return the following strings: rock, paper, or scissors
 function getComputerChoice() {
     const randomNum = Math.floor(Math.random() * 3) + 1;
     if (randomNum === 1) {
-        return "Rock";
+        return "rock";
     }
     else if (randomNum === 2) {
-        return "Paper";
+        return "paper";
     }
     else {
-        return "Scissors";
+        return "scissors";
     }
 }
 const result = getComputerChoice();
@@ -27,7 +27,9 @@ getHumanChoice will return the player's input
 */
 function getHumanChoice() {
     const humanChoice = prompt("Rock, Paper, or Scissors?");
-    return humanChoice; 
+    return humanChoice.toLowerCase(); 
 }
 const humanResult = getHumanChoice();
 console.log("Human Choice: " + humanResult);
+
+/* Create new function: playRound */
