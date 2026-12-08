@@ -1,3 +1,7 @@
+/* Global variables */
+let humanScore = 0;
+let computerScore = 0;
+
 /* 
 Create new function: getComputerChoice 
 getComputerChoice will return the following strings: rock, paper, or scissors 
