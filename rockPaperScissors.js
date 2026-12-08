@@ -18,8 +18,8 @@ function getComputerChoice() {
         return "scissors";
     }
 }
-const result = getComputerChoice();
-console.log("Computer's Choice: " + result);
+// const result = getComputerChoice();
+// console.log("Computer's Choice: " + result);
 
 /* 
 Create new function: getHumanChoice
@@ -29,7 +29,46 @@ function getHumanChoice() {
     const humanChoice = prompt("Rock, Paper, or Scissors?");
     return humanChoice.toLowerCase(); 
 }
-const humanResult = getHumanChoice();
-console.log("Human Choice: " + humanResult);
+// const humanResult = getHumanChoice();
+// console.log("Human's Choice: " + humanResult);
 
 /* Create new function: playRound */
+function playRound(humanChoice, computerChoice) {
+    if (humanChoice === computerChoice) {
+        return "Draw/Tie!";
+    }
+    else if (humanChoice === "rock" && computerChoice === "paper") {
+        computerScore++;
+        return "You lose! Paper beats rock.";
+    }
+    else if (humanChoice === "rock" && computerChoice === "scissors") {
+        humanScore++;
+        return "You win! Rock beats scissors.";
+    }
+    else if (humanChoice === "paper" && computerChoice === "rock") {
+        humanScore++;
+        return "You win! Paper beats rock.";
+    }
+    else if (humanChoice === "paper" && computerChoice === "scissors") {
+        computerScore++;
+        return "You lose! Scissors beats paper.";
+    }
+    else if (humanChoice === "scissors" && computerChoice === "rock") {
+        computerScore++;
+        return "You lose! Rock beats Scissors.";
+    }
+    else if (humanChoice === "scissors" && computerChoice === "paper") {
+        humanScore++;
+        return "You win! Scissors beats paper.";
+    }
+    else {
+        return "Unknown error occurred."
+    }
+}
+
+const humanSelection = getHumanChoice();
+const computerSelection = getComputerChoice();
+
+console.log(playRound(humanSelection, computerSelection));
+console.log(humanScore);
+console.log(computerScore);
