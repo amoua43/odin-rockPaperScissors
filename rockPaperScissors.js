@@ -72,3 +72,4 @@ const computerSelection = getComputerChoice();
 console.log(playRound(humanSelection, computerSelection));
 console.log(humanScore);
 console.log(computerScore);
+console.log("hello world");
