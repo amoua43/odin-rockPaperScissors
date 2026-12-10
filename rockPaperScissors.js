@@ -70,9 +70,11 @@ function playGame() {
         const computerSelection = getComputerChoice();
 
         const roundResult = playRound(humanSelection,computerSelection);
-        console.log(roundResult);
+        console.log(`${roundResult}
+Human Score: ${humanScore}
+Computer Score: ${computerScore}`);
     }
-    console.log(`
+    console.log(`Final Scores:
 Human Score: ${humanScore}
 Computer Score: ${computerScore}`);
 
