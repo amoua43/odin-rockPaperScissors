@@ -1,1 +1,3 @@
 # odin-rockPaperScissors
+
+This project will showcase my understanding and current knowledge of JavaScript. The project's outlines require us to build a rock, paper, scissors game that can be played inside of the dev tools console. Some of the biggest pillars of this project is understanding how to declare variables of different data types, the usage of functions, and understanding conditionals such as if/else loops. My biggest takeaway from this project is understanding how to use functions and how to call those functions to return the desired outputs.
