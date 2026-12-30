@@ -46,36 +46,37 @@ function playGame() {
     function playRound(playerSelection, computerSelection) {
     console.log("The Player has chosen: " + playerSelection);
     console.log("The Computer has chosen: " + computerSelection);
-
+    
+    const divResults = document.querySelector("#displayResults");
     if (playerSelection === computerSelection) {
-        return "Draw/Tie!";
+        divResults.textContent = "Draw/Tie!";
     }
     else if (playerSelection === "rock" && computerSelection === "paper") {
         computerScore++;
-        return "You lose! Paper beats rock.";
+        divResults.textContent = "You lose! Paper beats rock.";
     }
     else if (playerSelection === "rock" && computerSelection === "scissors") {
         humanScore++;
-        return "You win! Rock beats scissors.";
+        divResults.textContent = "You win! Rock beats scissors.";
     }
     else if (playerSelection === "paper" && computerSelection === "rock") {
         humanScore++;
-        return "You win! Paper beats rock.";
+        divResults.textContent = "You win! Paper beats rock.";
     }
     else if (playerSelection === "paper" && computerSelection === "scissors") {
         computerScore++;
-        return "You lose! Scissors beats paper.";
+        divResults.textContent = "You lose! Scissors beats paper.";
     }
     else if (playerSelection === "scissors" && computerSelection === "rock") {
         computerScore++;
-        return "You lose! Rock beats Scissors.";
+        divResults.textContent = "You lose! Rock beats Scissors.";
     }
     else if (playerSelection === "scissors" && computerSelection === "paper") {
         humanScore++;
-        return "You win! Scissors beats paper.";
+        divResults.textContent = "You win! Scissors beats paper.";
     }
     else {
-        return "Unknown error occurred."
+        divResults.textContent = "Unknown error occurred."
     }
 }
 //     for (let i = 0; i < 5; i++) {
